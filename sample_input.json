@@ -1,0 +1,46 @@
+{
+  "social_posts": [
+    {
+      "label": "x_post_1",
+      "platform": "X",
+      "text": "Adulting is expensive. Your credit card should actually give something back. Altitude gives you rewards on streaming, food delivery, travel, and everyday moments. Apply now and start earning for how you already live."
+    },
+    {
+      "label": "instagram_post_1",
+      "platform": "Instagram",
+      "text": "Money should move with your life. Altitude brings together flexible checking and rewards built around how you actually spend, from streaming nights to weekend trips. Learn more."
+    },
+    {
+      "label": "linkedin_post_1",
+      "platform": "LinkedIn",
+      "text": "Early career professionals need financial products that are transparent, flexible, and built for real spending habits. Altitude helps young adults manage everyday banking with clarity and confidence. Get started today."
+    }
+  ],
+  "emails": [
+    {
+      "label": "email_1_awareness",
+      "subject": "Meet Altitude: banking that fits how you actually live",
+      "preview_text": "Checking and rewards designed for streaming, food delivery, travel, and everyday spending.",
+      "body": "Altitude helps young adults bank smarter with transparent checking, no hidden fees, and rewards that match real-life spending habits.",
+      "cta": "Learn more"
+    },
+    {
+      "label": "email_2_nurture",
+      "subject": "Turn your everyday spending into more of what you actually want",
+      "preview_text": "See how Altitude rewards cardholders for the purchases they already make every week.",
+      "body": "From takeout to travel, the Altitude credit card helps you earn rewards on the categories that matter most.",
+      "cta": "Apply now"
+    }
+  ],
+  "web_content": {
+    "hero_section": {
+      "headline": "Banking that fits real life",
+      "subheadline": "Checking and rewards built around how young adults actually spend.",
+      "cta": "Get started"
+    },
+    "bottom_cta_section": {
+      "headline": "Ready to bank smarter?",
+      "cta": "Apply now"
+    }
+  }
+}

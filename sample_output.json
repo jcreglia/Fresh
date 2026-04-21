@@ -1,0 +1,116 @@
+{
+  "summary": {
+    "total_assets_checked": 7,
+    "passed": 6,
+    "failed": 1,
+    "warnings": 0,
+    "overall_status": "fail"
+  },
+  "results": [
+    {
+      "asset_type": "social_post",
+      "asset_label": "x_post_1",
+      "platform": "X",
+      "status": "pass",
+      "issues": [],
+      "recommendations": [],
+      "metrics": {
+        "character_count": 221,
+        "character_limit": 280,
+        "characters_remaining": 59,
+        "word_count": 33,
+        "cta_detected": true
+      }
+    },
+    {
+      "asset_type": "social_post",
+      "asset_label": "instagram_post_1",
+      "platform": "Instagram",
+      "status": "pass",
+      "issues": [],
+      "recommendations": [],
+      "metrics": {
+        "character_count": 180,
+        "character_limit": 2200,
+        "characters_remaining": 2020,
+        "word_count": 26,
+        "cta_detected": true
+      }
+    },
+    {
+      "asset_type": "social_post",
+      "asset_label": "linkedin_post_1",
+      "platform": "LinkedIn",
+      "status": "pass",
+      "issues": [],
+      "recommendations": [],
+      "metrics": {
+        "character_count": 219,
+        "character_limit": 3000,
+        "characters_remaining": 2781,
+        "word_count": 30,
+        "cta_detected": true
+      }
+    },
+    {
+      "asset_type": "email",
+      "asset_label": "email_1_awareness",
+      "status": "pass",
+      "issues": [],
+      "recommendations": [],
+      "metrics": {
+        "subject_length": 52,
+        "subject_recommended_max": 60,
+        "preview_length": 91,
+        "preview_recommended_max": 90,
+        "body_character_count": 132,
+        "body_word_count": 18,
+        "cta_detected": true
+      }
+    },
+    {
+      "asset_type": "email",
+      "asset_label": "email_2_nurture",
+      "status": "fail",
+      "issues": [
+        "Subject line exceeds recommended max by 3 characters."
+      ],
+      "recommendations": [
+        "Shorten the subject line for stronger mobile readability."
+      ],
+      "metrics": {
+        "subject_length": 63,
+        "subject_recommended_max": 60,
+        "preview_length": 84,
+        "preview_recommended_max": 90,
+        "body_character_count": 108,
+        "body_word_count": 18,
+        "cta_detected": true
+      }
+    },
+    {
+      "asset_type": "web_section",
+      "asset_label": "hero_section",
+      "status": "pass",
+      "issues": [],
+      "recommendations": [],
+      "metrics": {
+        "character_count": 82,
+        "word_count": 12,
+        "cta_detected": true
+      }
+    },
+    {
+      "asset_type": "web_section",
+      "asset_label": "bottom_cta_section",
+      "status": "pass",
+      "issues": [],
+      "recommendations": [],
+      "metrics": {
+        "character_count": 32,
+        "word_count": 5,
+        "cta_detected": true
+      }
+    }
+  ]
+}
